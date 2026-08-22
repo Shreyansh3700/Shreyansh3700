@@ -92,19 +92,6 @@ An incremental Python + DuckDB warehouse transforming 750+ tech-news records int
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shreyansh3700&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyansh3700&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Shreyansh3700&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ### 🌐 Connect With Me
 
 <div align="center">
