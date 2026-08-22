@@ -76,7 +76,7 @@ A production-grade RAG platform with authenticated multi-session conversations, 
 </td>
 <td width="50%" valign="top">
 
-**Incremental ARR Data Warehouse & Semantic Search**
+**[Incremental ARR Data Warehouse & Semantic Search](https://github.com/Shreyansh3700/incremental-arr-warehouse)**
 
 An incremental Python + DuckDB warehouse transforming 750+ tech-news records into queryable ARR observations using Bronze/Silver/Gold layers.
 
@@ -89,8 +89,6 @@ An incremental Python + DuckDB warehouse transforming 750+ tech-news records int
 </td>
 </tr>
 </table>
-
-> *(Repo link for the ARR project isn't public yet — swap in the URL once you push it.)*
 
 ---
 
