@@ -2,7 +2,7 @@
 
 # Hi, I'm Shreyansh 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Data+Engineer+%7C+AI%2FML+Engineer;Building+RAG+%26+LLM+application+architecture;Streaming+Pipelines+%C2%B7+Search+Infra+%C2%B7+Scalable+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Data+Engineer;Building+Spark+%26+Kafka+data+platforms;Lakehouses+%C2%B7+Streaming+Pipelines+%C2%B7+Data+Quality" alt="Typing SVG" />
 
 </div>
 
@@ -10,12 +10,14 @@
 
 ### 🚀 About Me
 
-I'm a Data & AI Engineer with 2.5+ years building distributed data platforms and production AI systems — currently deepening my focus on **Retrieval-Augmented Generation (RAG)** and **LLM application architecture**.
+I'm a **Data Engineer** building reliable production data systems: streaming pipelines, lakehouse platforms, data-quality controls, and search infrastructure.
 
-- 🔭 Currently a **Data Engineer at Sprouts.ai**, building real-time streaming pipelines and semantic-caching services for LLM workloads
-- 🧠 On the side, I design and ship **RAG systems** — hybrid retrieval, citation-aware responses, async ingestion pipelines
-- 🌱 Currently deepening my knowledge of retrieval evaluation, vector search architecture, and scalable LLM infrastructure
-- 💬 Ask me about Kafka, Spark, Airflow, LangChain, or vector databases
+- 🔭 Currently a **Data Engineer at Sprouts.ai**, building Spark, Kafka, and Iceberg/Nessie lakehouse pipelines
+- ⚡ Reduced vendor data go-live time from **7 days to 3 days** through automated, gated data promotion
+- 📈 Built real-time Kafka and Spark Streaming pipelines processing approximately **50 GB/day**, improving freshness from around **4 hours to under 30 minutes**
+- 🧪 Focused on data quality, reconciliation, observability, and production troubleshooting
+- 🧠 Also experienced with FastAPI services, semantic caching, vector search, and LLM observability
+- 💬 Ask me about PySpark, Kafka, Airflow, Iceberg, data pipelines, or lakehouse architecture
 - 📫 Reach me at **pandeyshreyansh46@gmail.com**
 
 ---
@@ -25,33 +27,32 @@ I'm a Data & AI Engineer with 2.5+ years building distributed data platforms and
 <div align="center">
 
 **Languages & Backend**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Data Engineering**
+
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-004E8C?style=for-the-badge&logo=apacheiceberg&logoColor=white)
+![Debezium](https://img.shields.io/badge/Debezium-FF6D00?style=for-the-badge&logo=debezium&logoColor=white)
 
-**AI / LLM Engineering**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white)
+**Databases & Storage**
 
-**Databases & Search**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 
-**Cloud & DevOps**
+**Infrastructure & Quality**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 </div>
 
@@ -63,28 +64,53 @@ I'm a Data & AI Engineer with 2.5+ years building distributed data platforms and
 <tr>
 <td width="50%" valign="top">
 
-**[Nexus Knowledge Engine](https://github.com/Shreyansh3700/nexus-rag)**
+#### [Real-Time Commerce Lakehouse Platform](https://github.com/Shreyansh3700/commerce-lakehouse-platform)
 
-A production-grade RAG platform with authenticated multi-session conversations, async document ingestion, hybrid retrieval, and real-time SSE streaming.
+An end-to-end CDC platform moving PostgreSQL changes through Kafka and Spark Structured Streaming into an Iceberg lakehouse.
 
-`FastAPI` `LangChain` `Milvus` `ARQ` `Docker Compose`
+`PySpark` `Kafka` `Debezium` `Iceberg` `Nessie` `PostgreSQL`
 
-- Hybrid retrieval: dense vector search + BM25 with Reciprocal Rank Fusion + cross-encoder reranking
-- Async ingestion pipeline (ARQ, Redis, MinIO) preserving page-level metadata
-- JWT auth, persistent conversation history, citation-aware streaming responses
+- Built Bronze, Silver, and Gold lakehouse layers for 1M+ orders and 2M+ order items
+- Made CDC replays safe with WAL LSN-based ordering for duplicate and out-of-order events
+- Added schema-evolution patterns, quality gates, dead-letter queues, and six analytics-ready Gold tables
 
 </td>
 <td width="50%" valign="top">
 
-**[Incremental ARR Data Warehouse & Semantic Search](https://github.com/Shreyansh3700/incremental-arr-warehouse)**
+#### [Incremental ARR Data Warehouse](https://github.com/Shreyansh3700/incremental-arr-warehouse)
 
-An incremental Python + DuckDB warehouse transforming 750+ tech-news records into queryable ARR observations using Bronze/Silver/Gold layers.
+An incremental warehouse that converts messy technology-news data into clean, queryable ARR observations.
 
 `Python` `DuckDB` `RapidFuzz` `Sentence Transformers`
 
-- Idempotent ingestion with content hashing and watermark-based backfills
-- Entity resolution via exact + fuzzy matching across inconsistent company names
-- 37 automated pytest tests covering edge cases and corrections
+- Bronze/Silver/Gold architecture with idempotent ingestion and watermark-based backfills
+- Entity resolution across inconsistent company names using exact and fuzzy matching
+- 37 automated tests covering duplicates, corrections, and late-arriving records
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Nexus Knowledge Engine](https://github.com/Shreyansh3700/nexus-rag)
+
+A production-style RAG application for querying documents with hybrid retrieval and citation-aware responses.
+
+`FastAPI` `LangChain` `Milvus` `Redis` `PostgreSQL` `Docker`
+
+- Hybrid dense and BM25 retrieval with Reciprocal Rank Fusion
+- Async, idempotent ingestion with page-level citation metadata
+- JWT authentication, persistent conversations, and real-time SSE streaming
+
+</td>
+<td width="50%" valign="top">
+
+#### What I'm focused on
+
+- Building dependable Spark and Kafka data pipelines
+- Designing Iceberg lakehouses and CDC architectures
+- Improving data quality, observability, and reconciliation
+- Deepening expertise in scalable data-platform engineering
 
 </td>
 </tr>
@@ -97,7 +123,7 @@ An incremental Python + DuckDB warehouse transforming 750+ tech-news records int
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyans370)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-two-wine-77.vercel.app/#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shreyanshpandey.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pandeyshreyansh46@gmail.com)
 
 </div>
